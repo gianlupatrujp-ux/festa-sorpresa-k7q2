@@ -1,0 +1,935 @@
+{
+  "frames": {
+    "building_brick": {
+      "frame": {
+        "x": 1,
+        "y": 1,
+        "w": 64,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 96
+      }
+    },
+    "building_stone": {
+      "frame": {
+        "x": 66,
+        "y": 1,
+        "w": 64,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 96
+      }
+    },
+    "building_peach": {
+      "frame": {
+        "x": 131,
+        "y": 1,
+        "w": 64,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 96
+      }
+    },
+    "building_mint": {
+      "frame": {
+        "x": 196,
+        "y": 1,
+        "w": 64,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 96
+      }
+    },
+    "shop_cafe": {
+      "frame": {
+        "x": 261,
+        "y": 1,
+        "w": 64,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 96
+      }
+    },
+    "shop_flowers": {
+      "frame": {
+        "x": 326,
+        "y": 1,
+        "w": 64,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 96
+      }
+    },
+    "shop_bakery": {
+      "frame": {
+        "x": 391,
+        "y": 1,
+        "w": 64,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 96
+      }
+    },
+    "kiosk": {
+      "frame": {
+        "x": 1,
+        "y": 98,
+        "w": 40,
+        "h": 40
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 40,
+        "h": 40
+      },
+      "sourceSize": {
+        "w": 40,
+        "h": 40
+      }
+    },
+    "car_red_right": {
+      "frame": {
+        "x": 235,
+        "y": 98,
+        "w": 34,
+        "h": 22
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 34,
+        "h": 22
+      },
+      "sourceSize": {
+        "w": 34,
+        "h": 22
+      }
+    },
+    "car_red_left": {
+      "frame": {
+        "x": 270,
+        "y": 98,
+        "w": 34,
+        "h": 22
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 34,
+        "h": 22
+      },
+      "sourceSize": {
+        "w": 34,
+        "h": 22
+      }
+    },
+    "car_blue_right": {
+      "frame": {
+        "x": 305,
+        "y": 98,
+        "w": 34,
+        "h": 22
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 34,
+        "h": 22
+      },
+      "sourceSize": {
+        "w": 34,
+        "h": 22
+      }
+    },
+    "car_blue_left": {
+      "frame": {
+        "x": 340,
+        "y": 98,
+        "w": 34,
+        "h": 22
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 34,
+        "h": 22
+      },
+      "sourceSize": {
+        "w": 34,
+        "h": 22
+      }
+    },
+    "car_yellow_right": {
+      "frame": {
+        "x": 375,
+        "y": 98,
+        "w": 34,
+        "h": 22
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 34,
+        "h": 22
+      },
+      "sourceSize": {
+        "w": 34,
+        "h": 22
+      }
+    },
+    "car_yellow_left": {
+      "frame": {
+        "x": 410,
+        "y": 98,
+        "w": 34,
+        "h": 22
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 34,
+        "h": 22
+      },
+      "sourceSize": {
+        "w": 34,
+        "h": 22
+      }
+    },
+    "car_green_right": {
+      "frame": {
+        "x": 445,
+        "y": 98,
+        "w": 34,
+        "h": 22
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 34,
+        "h": 22
+      },
+      "sourceSize": {
+        "w": 34,
+        "h": 22
+      }
+    },
+    "car_green_left": {
+      "frame": {
+        "x": 1,
+        "y": 139,
+        "w": 34,
+        "h": 22
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 34,
+        "h": 22
+      },
+      "sourceSize": {
+        "w": 34,
+        "h": 22
+      }
+    },
+    "car_pink_right": {
+      "frame": {
+        "x": 36,
+        "y": 139,
+        "w": 34,
+        "h": 22
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 34,
+        "h": 22
+      },
+      "sourceSize": {
+        "w": 34,
+        "h": 22
+      }
+    },
+    "car_pink_left": {
+      "frame": {
+        "x": 71,
+        "y": 139,
+        "w": 34,
+        "h": 22
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 34,
+        "h": 22
+      },
+      "sourceSize": {
+        "w": 34,
+        "h": 22
+      }
+    },
+    "bus_right": {
+      "frame": {
+        "x": 117,
+        "y": 98,
+        "w": 58,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 58,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 58,
+        "h": 28
+      }
+    },
+    "bus_left": {
+      "frame": {
+        "x": 176,
+        "y": 98,
+        "w": 58,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 58,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 58,
+        "h": 28
+      }
+    },
+    "scooter_right": {
+      "frame": {
+        "x": 169,
+        "y": 139,
+        "w": 20,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 20,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 20,
+        "h": 16
+      }
+    },
+    "scooter_left": {
+      "frame": {
+        "x": 190,
+        "y": 139,
+        "w": 20,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 20,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 20,
+        "h": 16
+      }
+    },
+    "traffic_light_red": {
+      "frame": {
+        "x": 42,
+        "y": 98,
+        "w": 10,
+        "h": 39
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 10,
+        "h": 39
+      },
+      "sourceSize": {
+        "w": 10,
+        "h": 39
+      }
+    },
+    "traffic_light_yellow": {
+      "frame": {
+        "x": 53,
+        "y": 98,
+        "w": 10,
+        "h": 39
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 10,
+        "h": 39
+      },
+      "sourceSize": {
+        "w": 10,
+        "h": 39
+      }
+    },
+    "traffic_light_green": {
+      "frame": {
+        "x": 64,
+        "y": 98,
+        "w": 10,
+        "h": 39
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 10,
+        "h": 39
+      },
+      "sourceSize": {
+        "w": 10,
+        "h": 39
+      }
+    },
+    "streetlamp": {
+      "frame": {
+        "x": 489,
+        "y": 1,
+        "w": 12,
+        "h": 41
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 41
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 41
+      }
+    },
+    "bench": {
+      "frame": {
+        "x": 106,
+        "y": 139,
+        "w": 30,
+        "h": 19
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 19
+      },
+      "sourceSize": {
+        "w": 30,
+        "h": 19
+      }
+    },
+    "planter": {
+      "frame": {
+        "x": 137,
+        "y": 139,
+        "w": 18,
+        "h": 18
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 18
+      },
+      "sourceSize": {
+        "w": 18,
+        "h": 18
+      }
+    },
+    "trash_bin": {
+      "frame": {
+        "x": 156,
+        "y": 139,
+        "w": 12,
+        "h": 17
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 17
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 17
+      }
+    },
+    "bollard": {
+      "frame": {
+        "x": 224,
+        "y": 139,
+        "w": 6,
+        "h": 13
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 6,
+        "h": 13
+      },
+      "sourceSize": {
+        "w": 6,
+        "h": 13
+      }
+    },
+    "bus_stop": {
+      "frame": {
+        "x": 75,
+        "y": 98,
+        "w": 14,
+        "h": 37
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 37
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 37
+      }
+    },
+    "tree_round": {
+      "frame": {
+        "x": 456,
+        "y": 1,
+        "w": 32,
+        "h": 43
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 43
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 43
+      }
+    },
+    "cafe_table": {
+      "frame": {
+        "x": 90,
+        "y": 98,
+        "w": 26,
+        "h": 30
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 26,
+        "h": 30
+      },
+      "sourceSize": {
+        "w": 26,
+        "h": 30
+      }
+    },
+    "pigeon_0": {
+      "frame": {
+        "x": 231,
+        "y": 139,
+        "w": 10,
+        "h": 9
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 10,
+        "h": 9
+      },
+      "sourceSize": {
+        "w": 10,
+        "h": 9
+      }
+    },
+    "pigeon_1": {
+      "frame": {
+        "x": 242,
+        "y": 139,
+        "w": 10,
+        "h": 9
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 10,
+        "h": 9
+      },
+      "sourceSize": {
+        "w": 10,
+        "h": 9
+      }
+    },
+    "flower_pot_pink": {
+      "frame": {
+        "x": 211,
+        "y": 139,
+        "w": 12,
+        "h": 14
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 14
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 14
+      }
+    }
+  },
+  "meta": {
+    "app": "tools/assets (generato)",
+    "version": "1.0",
+    "image": "city.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 502,
+      "h": 162
+    },
+    "scale": "1",
+    "bodies": {
+      "building_brick": {
+        "x": 0,
+        "y": 70,
+        "w": 64,
+        "h": 26
+      },
+      "building_stone": {
+        "x": 0,
+        "y": 70,
+        "w": 64,
+        "h": 26
+      },
+      "building_peach": {
+        "x": 0,
+        "y": 70,
+        "w": 64,
+        "h": 26
+      },
+      "building_mint": {
+        "x": 0,
+        "y": 70,
+        "w": 64,
+        "h": 26
+      },
+      "shop_cafe": {
+        "x": 0,
+        "y": 70,
+        "w": 64,
+        "h": 26
+      },
+      "shop_flowers": {
+        "x": 0,
+        "y": 70,
+        "w": 64,
+        "h": 26
+      },
+      "shop_bakery": {
+        "x": 0,
+        "y": 70,
+        "w": 64,
+        "h": 26
+      },
+      "kiosk": {
+        "x": 2,
+        "y": 18,
+        "w": 36,
+        "h": 20
+      },
+      "car_red_right": {
+        "x": 1,
+        "y": 8,
+        "w": 32,
+        "h": 11
+      },
+      "car_red_left": {
+        "x": 1,
+        "y": 8,
+        "w": 32,
+        "h": 11
+      },
+      "car_blue_right": {
+        "x": 1,
+        "y": 8,
+        "w": 32,
+        "h": 11
+      },
+      "car_blue_left": {
+        "x": 1,
+        "y": 8,
+        "w": 32,
+        "h": 11
+      },
+      "car_yellow_right": {
+        "x": 1,
+        "y": 8,
+        "w": 32,
+        "h": 11
+      },
+      "car_yellow_left": {
+        "x": 1,
+        "y": 8,
+        "w": 32,
+        "h": 11
+      },
+      "car_green_right": {
+        "x": 1,
+        "y": 8,
+        "w": 32,
+        "h": 11
+      },
+      "car_green_left": {
+        "x": 1,
+        "y": 8,
+        "w": 32,
+        "h": 11
+      },
+      "car_pink_right": {
+        "x": 1,
+        "y": 8,
+        "w": 32,
+        "h": 11
+      },
+      "car_pink_left": {
+        "x": 1,
+        "y": 8,
+        "w": 32,
+        "h": 11
+      },
+      "bus_right": {
+        "x": 1,
+        "y": 4,
+        "w": 56,
+        "h": 20
+      },
+      "bus_left": {
+        "x": 1,
+        "y": 4,
+        "w": 56,
+        "h": 20
+      },
+      "scooter_right": {
+        "x": 1,
+        "y": 6,
+        "w": 18,
+        "h": 8
+      },
+      "scooter_left": {
+        "x": 1,
+        "y": 6,
+        "w": 18,
+        "h": 8
+      },
+      "traffic_light_red": {
+        "x": 2,
+        "y": 33,
+        "w": 6,
+        "h": 6
+      },
+      "traffic_light_yellow": {
+        "x": 2,
+        "y": 33,
+        "w": 6,
+        "h": 6
+      },
+      "traffic_light_green": {
+        "x": 2,
+        "y": 33,
+        "w": 6,
+        "h": 6
+      },
+      "streetlamp": {
+        "x": 3,
+        "y": 35,
+        "w": 6,
+        "h": 5
+      },
+      "bench": {
+        "x": 1,
+        "y": 9,
+        "w": 28,
+        "h": 9
+      },
+      "planter": {
+        "x": 1,
+        "y": 9,
+        "w": 16,
+        "h": 9
+      },
+      "trash_bin": {
+        "x": 1,
+        "y": 8,
+        "w": 10,
+        "h": 8
+      },
+      "bollard": {
+        "x": 0,
+        "y": 6,
+        "w": 6,
+        "h": 6
+      },
+      "bus_stop": {
+        "x": 4,
+        "y": 30,
+        "w": 6,
+        "h": 6
+      },
+      "tree_round": {
+        "x": 11,
+        "y": 34,
+        "w": 10,
+        "h": 6
+      },
+      "cafe_table": {
+        "x": 4,
+        "y": 18,
+        "w": 18,
+        "h": 8
+      }
+    }
+  }
+}

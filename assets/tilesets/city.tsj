@@ -1,0 +1,377 @@
+{
+  "type": "tileset",
+  "version": "1.10",
+  "tiledversion": "1.10.2",
+  "name": "tiles_city",
+  "image": "city.png",
+  "imagewidth": 144,
+  "imageheight": 54,
+  "tilewidth": 16,
+  "tileheight": 16,
+  "margin": 1,
+  "spacing": 2,
+  "columns": 8,
+  "tilecount": 24,
+  "tiles": [
+    {
+      "id": 0,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "pave_0"
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "stone"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "pave_1"
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "stone"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "plaza"
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "stone"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "asphalt_0"
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "stone"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "asphalt_1"
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "stone"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "road_line_h"
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "stone"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "road_line_v"
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "stone"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "crosswalk_h"
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "stone"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "crosswalk_v"
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "stone"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "manhole"
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "stone"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "curb_n"
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "stone"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "curb_s"
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "stone"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "curb_w"
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "stone"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "curb_e"
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "stone"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "curb_ne"
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "stone"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "curb_nw"
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "stone"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "curb_se"
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "stone"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "curb_sw"
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "stone"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "road_double_yellow_h"
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "stone"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "road_stopline_n"
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "stone"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "drain"
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "stone"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "tree_pit"
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "dirt"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "grass_0"
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "grass"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "properties": [
+        {
+          "name": "name",
+          "type": "string",
+          "value": "bike_lane"
+        },
+        {
+          "name": "terrain",
+          "type": "string",
+          "value": "stone"
+        }
+      ]
+    }
+  ]
+}

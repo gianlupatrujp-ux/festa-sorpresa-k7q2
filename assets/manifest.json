@@ -1,0 +1,831 @@
+{
+  "_nota": "Generato da tools/assets/build.mjs. Percorsi relativi a /assets/. Vedi docs/HANDOFF.md per le convenzioni.",
+  "tilesets": {
+    "tiles_city": {
+      "image": "tilesets/city.png",
+      "tiled": "tilesets/city.tsj",
+      "index": "tilesets/city.tiles.json",
+      "tileWidth": 16,
+      "tileHeight": 16,
+      "margin": 1,
+      "spacing": 2
+    },
+    "tiles_forest": {
+      "image": "tilesets/forest.png",
+      "tiled": "tilesets/forest.tsj",
+      "index": "tilesets/forest.tiles.json",
+      "tileWidth": 16,
+      "tileHeight": 16,
+      "margin": 1,
+      "spacing": 2
+    },
+    "tiles_party": {
+      "image": "tilesets/party.png",
+      "tiled": "tilesets/party.tsj",
+      "index": "tilesets/party.tiles.json",
+      "tileWidth": 16,
+      "tileHeight": 16,
+      "margin": 1,
+      "spacing": 2
+    },
+    "tiles_suburb": {
+      "image": "tilesets/suburb.png",
+      "tiled": "tilesets/suburb.tsj",
+      "index": "tilesets/suburb.tiles.json",
+      "tileWidth": 16,
+      "tileHeight": 16,
+      "margin": 1,
+      "spacing": 2
+    }
+  },
+  "atlases": {
+    "props_city": {
+      "image": "props/city.png",
+      "json": "props/city.json"
+    },
+    "props_forest": {
+      "image": "props/forest.png",
+      "json": "props/forest.json"
+    },
+    "props_party": {
+      "image": "props/party.png",
+      "json": "props/party.json"
+    },
+    "props_suburb": {
+      "image": "props/suburb.png",
+      "json": "props/suburb.json"
+    },
+    "ui": {
+      "image": "ui/ui.png",
+      "json": "ui/ui.json"
+    }
+  },
+  "spritesheets": {
+    "char_alice": {
+      "image": "sprites/characters/alice.png",
+      "frameWidth": 32,
+      "frameHeight": 32
+    },
+    "char_andrea": {
+      "image": "sprites/characters/andrea.png",
+      "frameWidth": 32,
+      "frameHeight": 32
+    },
+    "char_angie": {
+      "image": "sprites/characters/angie.png",
+      "frameWidth": 32,
+      "frameHeight": 32
+    },
+    "char_carmen": {
+      "image": "sprites/characters/carmen.png",
+      "frameWidth": 32,
+      "frameHeight": 32
+    },
+    "char_edoardo": {
+      "image": "sprites/characters/edoardo.png",
+      "frameWidth": 32,
+      "frameHeight": 32
+    },
+    "char_elisa": {
+      "image": "sprites/characters/elisa.png",
+      "frameWidth": 32,
+      "frameHeight": 32
+    },
+    "char_francesca": {
+      "image": "sprites/characters/francesca.png",
+      "frameWidth": 32,
+      "frameHeight": 32
+    },
+    "char_gianluca": {
+      "image": "sprites/characters/gianluca.png",
+      "frameWidth": 32,
+      "frameHeight": 32
+    },
+    "char_giuno": {
+      "image": "sprites/characters/giuno.png",
+      "frameWidth": 32,
+      "frameHeight": 32
+    },
+    "char_michela": {
+      "image": "sprites/characters/michela.png",
+      "frameWidth": 32,
+      "frameHeight": 32
+    },
+    "char_micol": {
+      "image": "sprites/characters/micol.png",
+      "frameWidth": 32,
+      "frameHeight": 32
+    },
+    "char_pietro": {
+      "image": "sprites/characters/pietro.png",
+      "frameWidth": 32,
+      "frameHeight": 32
+    },
+    "char_sandro": {
+      "image": "sprites/characters/sandro.png",
+      "frameWidth": 32,
+      "frameHeight": 32
+    },
+    "char_tommy": {
+      "image": "sprites/characters/tommy.png",
+      "frameWidth": 32,
+      "frameHeight": 32
+    },
+    "squirrel": {
+      "image": "sprites/animals/squirrel.png",
+      "frameWidth": 16,
+      "frameHeight": 16
+    },
+    "dream_sheep": {
+      "image": "dream/sheep.png",
+      "frameWidth": 32,
+      "frameHeight": 24
+    },
+    "drive_horse_0": {
+      "image": "prologue/drive_horse_0.png",
+      "frameWidth": 40,
+      "frameHeight": 32
+    },
+    "drive_horse_1": {
+      "image": "prologue/drive_horse_1.png",
+      "frameWidth": 40,
+      "frameHeight": 32
+    },
+    "portrait_alice": {
+      "image": "portraits/alice.png",
+      "frameWidth": 96,
+      "frameHeight": 96
+    },
+    "portrait_andrea": {
+      "image": "portraits/andrea.png",
+      "frameWidth": 96,
+      "frameHeight": 96
+    },
+    "portrait_angie": {
+      "image": "portraits/angie.png",
+      "frameWidth": 96,
+      "frameHeight": 96
+    },
+    "portrait_carmen": {
+      "image": "portraits/carmen.png",
+      "frameWidth": 96,
+      "frameHeight": 96
+    },
+    "portrait_edoardo": {
+      "image": "portraits/edoardo.png",
+      "frameWidth": 96,
+      "frameHeight": 96
+    },
+    "portrait_elisa": {
+      "image": "portraits/elisa.png",
+      "frameWidth": 96,
+      "frameHeight": 96
+    },
+    "portrait_francesca": {
+      "image": "portraits/francesca.png",
+      "frameWidth": 96,
+      "frameHeight": 96
+    },
+    "portrait_gianluca": {
+      "image": "portraits/gianluca.png",
+      "frameWidth": 96,
+      "frameHeight": 96
+    },
+    "portrait_giuno": {
+      "image": "portraits/giuno.png",
+      "frameWidth": 96,
+      "frameHeight": 96
+    },
+    "portrait_michela": {
+      "image": "portraits/michela.png",
+      "frameWidth": 96,
+      "frameHeight": 96
+    },
+    "portrait_micol": {
+      "image": "portraits/micol.png",
+      "frameWidth": 96,
+      "frameHeight": 96
+    },
+    "portrait_pietro": {
+      "image": "portraits/pietro.png",
+      "frameWidth": 96,
+      "frameHeight": 96
+    },
+    "portrait_sandro": {
+      "image": "portraits/sandro.png",
+      "frameWidth": 96,
+      "frameHeight": 96
+    },
+    "portrait_tommy": {
+      "image": "portraits/tommy.png",
+      "frameWidth": 96,
+      "frameHeight": 96
+    }
+  },
+  "bitmapFonts": {
+    "cozy-outline": {
+      "image": "fonts/cozy-outline.png",
+      "xml": "fonts/cozy-outline.xml"
+    },
+    "cozy": {
+      "image": "fonts/cozy.png",
+      "xml": "fonts/cozy.xml"
+    }
+  },
+  "audio": {
+    "music": {
+      "music_city": [
+        "audio/music/city.ogg",
+        "audio/music/city.mp3"
+      ],
+      "music_dream": [
+        "audio/music/dream.ogg",
+        "audio/music/dream.mp3"
+      ],
+      "music_drive": [
+        "audio/music/drive.ogg",
+        "audio/music/drive.mp3"
+      ],
+      "music_finale": [
+        "audio/music/finale.ogg",
+        "audio/music/finale.mp3"
+      ],
+      "music_forest": [
+        "audio/music/forest.ogg",
+        "audio/music/forest.mp3"
+      ],
+      "music_funny": [
+        "audio/music/funny.ogg",
+        "audio/music/funny.mp3"
+      ],
+      "music_home": [
+        "audio/music/home.ogg",
+        "audio/music/home.mp3"
+      ],
+      "music_intro": [
+        "audio/music/intro.ogg",
+        "audio/music/intro.mp3"
+      ],
+      "music_menu": [
+        "audio/music/menu.ogg",
+        "audio/music/menu.mp3"
+      ],
+      "music_minigame": [
+        "audio/music/minigame.ogg",
+        "audio/music/minigame.mp3"
+      ],
+      "music_party": [
+        "audio/music/party.ogg",
+        "audio/music/party.mp3"
+      ],
+      "music_suburb": [
+        "audio/music/suburb.ogg",
+        "audio/music/suburb.mp3"
+      ],
+      "music_tender": [
+        "audio/music/tender.ogg",
+        "audio/music/tender.mp3"
+      ],
+      "music_tension": [
+        "audio/music/tension.ogg",
+        "audio/music/tension.mp3"
+      ]
+    },
+    "sfx": {
+      "sfx_alarm_clock": [
+        "audio/sfx/alarm_clock.ogg",
+        "audio/sfx/alarm_clock.mp3"
+      ],
+      "sfx_applause": [
+        "audio/sfx/applause.ogg",
+        "audio/sfx/applause.mp3"
+      ],
+      "sfx_aww": [
+        "audio/sfx/aww.ogg",
+        "audio/sfx/aww.mp3"
+      ],
+      "sfx_baa_0": [
+        "audio/sfx/baa_0.ogg",
+        "audio/sfx/baa_0.mp3"
+      ],
+      "sfx_baa_1": [
+        "audio/sfx/baa_1.ogg",
+        "audio/sfx/baa_1.mp3"
+      ],
+      "sfx_bag_rustle": [
+        "audio/sfx/bag_rustle.ogg",
+        "audio/sfx/bag_rustle.mp3"
+      ],
+      "sfx_balloon_pop": [
+        "audio/sfx/balloon_pop.ogg",
+        "audio/sfx/balloon_pop.mp3"
+      ],
+      "sfx_bark_0": [
+        "audio/sfx/bark_0.ogg",
+        "audio/sfx/bark_0.mp3"
+      ],
+      "sfx_bark_1": [
+        "audio/sfx/bark_1.ogg",
+        "audio/sfx/bark_1.mp3"
+      ],
+      "sfx_basket_drop": [
+        "audio/sfx/basket_drop.ogg",
+        "audio/sfx/basket_drop.mp3"
+      ],
+      "sfx_bee": [
+        "audio/sfx/bee.ogg",
+        "audio/sfx/bee.mp3"
+      ],
+      "sfx_bike_bell": [
+        "audio/sfx/bike_bell.ogg",
+        "audio/sfx/bike_bell.mp3"
+      ],
+      "sfx_bird_blackbird": [
+        "audio/sfx/bird_blackbird.ogg",
+        "audio/sfx/bird_blackbird.mp3"
+      ],
+      "sfx_bird_robin": [
+        "audio/sfx/bird_robin.ogg",
+        "audio/sfx/bird_robin.mp3"
+      ],
+      "sfx_bird_sparrow": [
+        "audio/sfx/bird_sparrow.ogg",
+        "audio/sfx/bird_sparrow.mp3"
+      ],
+      "sfx_bird_tit": [
+        "audio/sfx/bird_tit.ogg",
+        "audio/sfx/bird_tit.mp3"
+      ],
+      "sfx_brick_break": [
+        "audio/sfx/brick_break.ogg",
+        "audio/sfx/brick_break.mp3"
+      ],
+      "sfx_brick_place": [
+        "audio/sfx/brick_place.ogg",
+        "audio/sfx/brick_place.mp3"
+      ],
+      "sfx_bubble_pop": [
+        "audio/sfx/bubble_pop.ogg",
+        "audio/sfx/bubble_pop.mp3"
+      ],
+      "sfx_bump": [
+        "audio/sfx/bump.ogg",
+        "audio/sfx/bump.mp3"
+      ],
+      "sfx_bush_rustle": [
+        "audio/sfx/bush_rustle.ogg",
+        "audio/sfx/bush_rustle.mp3"
+      ],
+      "sfx_camera_shutter": [
+        "audio/sfx/camera_shutter.ogg",
+        "audio/sfx/camera_shutter.mp3"
+      ],
+      "sfx_candles_blow": [
+        "audio/sfx/candles_blow.ogg",
+        "audio/sfx/candles_blow.mp3"
+      ],
+      "sfx_car_door_close": [
+        "audio/sfx/car_door_close.ogg",
+        "audio/sfx/car_door_close.mp3"
+      ],
+      "sfx_car_door_open": [
+        "audio/sfx/car_door_open.ogg",
+        "audio/sfx/car_door_open.mp3"
+      ],
+      "sfx_car_engine": [
+        "audio/sfx/car_engine.ogg",
+        "audio/sfx/car_engine.mp3"
+      ],
+      "sfx_car_horn": [
+        "audio/sfx/car_horn.ogg",
+        "audio/sfx/car_horn.mp3"
+      ],
+      "sfx_car_pass": [
+        "audio/sfx/car_pass.ogg",
+        "audio/sfx/car_pass.mp3"
+      ],
+      "sfx_click": [
+        "audio/sfx/click.ogg",
+        "audio/sfx/click.mp3"
+      ],
+      "sfx_clock_tick": [
+        "audio/sfx/clock_tick.ogg",
+        "audio/sfx/clock_tick.mp3"
+      ],
+      "sfx_coffee_pour": [
+        "audio/sfx/coffee_pour.ogg",
+        "audio/sfx/coffee_pour.mp3"
+      ],
+      "sfx_confetti": [
+        "audio/sfx/confetti.ogg",
+        "audio/sfx/confetti.mp3"
+      ],
+      "sfx_confirm": [
+        "audio/sfx/confirm.ogg",
+        "audio/sfx/confirm.mp3"
+      ],
+      "sfx_cork_pop": [
+        "audio/sfx/cork_pop.ogg",
+        "audio/sfx/cork_pop.mp3"
+      ],
+      "sfx_countdown_beep": [
+        "audio/sfx/countdown_beep.ogg",
+        "audio/sfx/countdown_beep.mp3"
+      ],
+      "sfx_countdown_go": [
+        "audio/sfx/countdown_go.ogg",
+        "audio/sfx/countdown_go.mp3"
+      ],
+      "sfx_cow": [
+        "audio/sfx/cow.ogg",
+        "audio/sfx/cow.mp3"
+      ],
+      "sfx_crickets": [
+        "audio/sfx/crickets.ogg",
+        "audio/sfx/crickets.mp3"
+      ],
+      "sfx_crow": [
+        "audio/sfx/crow.ogg",
+        "audio/sfx/crow.mp3"
+      ],
+      "sfx_crowd_cheer": [
+        "audio/sfx/crowd_cheer.ogg",
+        "audio/sfx/crowd_cheer.mp3"
+      ],
+      "sfx_cuckoo": [
+        "audio/sfx/cuckoo.ogg",
+        "audio/sfx/cuckoo.mp3"
+      ],
+      "sfx_cup_clink": [
+        "audio/sfx/cup_clink.ogg",
+        "audio/sfx/cup_clink.mp3"
+      ],
+      "sfx_dialog_next": [
+        "audio/sfx/dialog_next.ogg",
+        "audio/sfx/dialog_next.mp3"
+      ],
+      "sfx_dialog_open": [
+        "audio/sfx/dialog_open.ogg",
+        "audio/sfx/dialog_open.mp3"
+      ],
+      "sfx_dog_whine": [
+        "audio/sfx/dog_whine.ogg",
+        "audio/sfx/dog_whine.mp3"
+      ],
+      "sfx_door_open": [
+        "audio/sfx/door_open.ogg",
+        "audio/sfx/door_open.mp3"
+      ],
+      "sfx_doorbell": [
+        "audio/sfx/doorbell.ogg",
+        "audio/sfx/doorbell.mp3"
+      ],
+      "sfx_drip": [
+        "audio/sfx/drip.ogg",
+        "audio/sfx/drip.mp3"
+      ],
+      "sfx_duck": [
+        "audio/sfx/duck.ogg",
+        "audio/sfx/duck.mp3"
+      ],
+      "sfx_fail": [
+        "audio/sfx/fail.ogg",
+        "audio/sfx/fail.mp3"
+      ],
+      "sfx_firework": [
+        "audio/sfx/firework.ogg",
+        "audio/sfx/firework.mp3"
+      ],
+      "sfx_frog": [
+        "audio/sfx/frog.ogg",
+        "audio/sfx/frog.mp3"
+      ],
+      "sfx_gasp": [
+        "audio/sfx/gasp.ogg",
+        "audio/sfx/gasp.mp3"
+      ],
+      "sfx_gift_unwrap": [
+        "audio/sfx/gift_unwrap.ogg",
+        "audio/sfx/gift_unwrap.mp3"
+      ],
+      "sfx_giggle": [
+        "audio/sfx/giggle.ogg",
+        "audio/sfx/giggle.mp3"
+      ],
+      "sfx_glass_clink": [
+        "audio/sfx/glass_clink.ogg",
+        "audio/sfx/glass_clink.mp3"
+      ],
+      "sfx_heart": [
+        "audio/sfx/heart.ogg",
+        "audio/sfx/heart.mp3"
+      ],
+      "sfx_hen": [
+        "audio/sfx/hen.ogg",
+        "audio/sfx/hen.mp3"
+      ],
+      "sfx_hmm": [
+        "audio/sfx/hmm.ogg",
+        "audio/sfx/hmm.mp3"
+      ],
+      "sfx_horse_neigh": [
+        "audio/sfx/horse_neigh.ogg",
+        "audio/sfx/horse_neigh.mp3"
+      ],
+      "sfx_horse_snort": [
+        "audio/sfx/horse_snort.ogg",
+        "audio/sfx/horse_snort.mp3"
+      ],
+      "sfx_jingle_minigame": [
+        "audio/sfx/jingle_minigame.ogg",
+        "audio/sfx/jingle_minigame.mp3"
+      ],
+      "sfx_jingle_surprise": [
+        "audio/sfx/jingle_surprise.ogg",
+        "audio/sfx/jingle_surprise.mp3"
+      ],
+      "sfx_jingle_tanti_auguri": [
+        "audio/sfx/jingle_tanti_auguri.ogg",
+        "audio/sfx/jingle_tanti_auguri.mp3"
+      ],
+      "sfx_jingle_win": [
+        "audio/sfx/jingle_win.ogg",
+        "audio/sfx/jingle_win.mp3"
+      ],
+      "sfx_jingle_zone": [
+        "audio/sfx/jingle_zone.ogg",
+        "audio/sfx/jingle_zone.mp3"
+      ],
+      "sfx_jump": [
+        "audio/sfx/jump.ogg",
+        "audio/sfx/jump.mp3"
+      ],
+      "sfx_kiss": [
+        "audio/sfx/kiss.ogg",
+        "audio/sfx/kiss.mp3"
+      ],
+      "sfx_knock": [
+        "audio/sfx/knock.ogg",
+        "audio/sfx/knock.mp3"
+      ],
+      "sfx_land": [
+        "audio/sfx/land.ogg",
+        "audio/sfx/land.mp3"
+      ],
+      "sfx_laugh_f": [
+        "audio/sfx/laugh_f.ogg",
+        "audio/sfx/laugh_f.mp3"
+      ],
+      "sfx_laugh_m": [
+        "audio/sfx/laugh_m.ogg",
+        "audio/sfx/laugh_m.mp3"
+      ],
+      "sfx_meow": [
+        "audio/sfx/meow.ogg",
+        "audio/sfx/meow.mp3"
+      ],
+      "sfx_meow_short": [
+        "audio/sfx/meow_short.ogg",
+        "audio/sfx/meow_short.mp3"
+      ],
+      "sfx_mhm": [
+        "audio/sfx/mhm.ogg",
+        "audio/sfx/mhm.mp3"
+      ],
+      "sfx_moka": [
+        "audio/sfx/moka.ogg",
+        "audio/sfx/moka.mp3"
+      ],
+      "sfx_msg_receive": [
+        "audio/sfx/msg_receive.ogg",
+        "audio/sfx/msg_receive.mp3"
+      ],
+      "sfx_msg_send": [
+        "audio/sfx/msg_send.ogg",
+        "audio/sfx/msg_send.mp3"
+      ],
+      "sfx_mushroom_pick": [
+        "audio/sfx/mushroom_pick.ogg",
+        "audio/sfx/mushroom_pick.mp3"
+      ],
+      "sfx_ooh": [
+        "audio/sfx/ooh.ogg",
+        "audio/sfx/ooh.mp3"
+      ],
+      "sfx_oops": [
+        "audio/sfx/oops.ogg",
+        "audio/sfx/oops.mp3"
+      ],
+      "sfx_owl": [
+        "audio/sfx/owl.ogg",
+        "audio/sfx/owl.mp3"
+      ],
+      "sfx_page_turn": [
+        "audio/sfx/page_turn.ogg",
+        "audio/sfx/page_turn.mp3"
+      ],
+      "sfx_paper": [
+        "audio/sfx/paper.ogg",
+        "audio/sfx/paper.mp3"
+      ],
+      "sfx_phone_vibrate": [
+        "audio/sfx/phone_vibrate.ogg",
+        "audio/sfx/phone_vibrate.mp3"
+      ],
+      "sfx_pickup": [
+        "audio/sfx/pickup.ogg",
+        "audio/sfx/pickup.mp3"
+      ],
+      "sfx_pigeon": [
+        "audio/sfx/pigeon.ogg",
+        "audio/sfx/pigeon.mp3"
+      ],
+      "sfx_poop_pick": [
+        "audio/sfx/poop_pick.ogg",
+        "audio/sfx/poop_pick.mp3"
+      ],
+      "sfx_purr": [
+        "audio/sfx/purr.ogg",
+        "audio/sfx/purr.mp3"
+      ],
+      "sfx_rooster": [
+        "audio/sfx/rooster.ogg",
+        "audio/sfx/rooster.mp3"
+      ],
+      "sfx_rps_reveal": [
+        "audio/sfx/rps_reveal.ogg",
+        "audio/sfx/rps_reveal.mp3"
+      ],
+      "sfx_rps_shake": [
+        "audio/sfx/rps_shake.ogg",
+        "audio/sfx/rps_shake.mp3"
+      ],
+      "sfx_sad_trombone": [
+        "audio/sfx/sad_trombone.ogg",
+        "audio/sfx/sad_trombone.mp3"
+      ],
+      "sfx_scooter_pass": [
+        "audio/sfx/scooter_pass.ogg",
+        "audio/sfx/scooter_pass.mp3"
+      ],
+      "sfx_seatbelt": [
+        "audio/sfx/seatbelt.ogg",
+        "audio/sfx/seatbelt.mp3"
+      ],
+      "sfx_sheep_jump": [
+        "audio/sfx/sheep_jump.ogg",
+        "audio/sfx/sheep_jump.mp3"
+      ],
+      "sfx_sigh": [
+        "audio/sfx/sigh.ogg",
+        "audio/sfx/sigh.mp3"
+      ],
+      "sfx_snore": [
+        "audio/sfx/snore.ogg",
+        "audio/sfx/snore.mp3"
+      ],
+      "sfx_sparkle": [
+        "audio/sfx/sparkle.ogg",
+        "audio/sfx/sparkle.mp3"
+      ],
+      "sfx_splash": [
+        "audio/sfx/splash.ogg",
+        "audio/sfx/splash.mp3"
+      ],
+      "sfx_squirrel": [
+        "audio/sfx/squirrel.ogg",
+        "audio/sfx/squirrel.mp3"
+      ],
+      "sfx_step_dirt_0": [
+        "audio/sfx/step_dirt_0.ogg",
+        "audio/sfx/step_dirt_0.mp3"
+      ],
+      "sfx_step_dirt_1": [
+        "audio/sfx/step_dirt_1.ogg",
+        "audio/sfx/step_dirt_1.mp3"
+      ],
+      "sfx_step_grass_0": [
+        "audio/sfx/step_grass_0.ogg",
+        "audio/sfx/step_grass_0.mp3"
+      ],
+      "sfx_step_grass_1": [
+        "audio/sfx/step_grass_1.ogg",
+        "audio/sfx/step_grass_1.mp3"
+      ],
+      "sfx_step_soft_0": [
+        "audio/sfx/step_soft_0.ogg",
+        "audio/sfx/step_soft_0.mp3"
+      ],
+      "sfx_step_soft_1": [
+        "audio/sfx/step_soft_1.ogg",
+        "audio/sfx/step_soft_1.mp3"
+      ],
+      "sfx_step_stone_0": [
+        "audio/sfx/step_stone_0.ogg",
+        "audio/sfx/step_stone_0.mp3"
+      ],
+      "sfx_step_stone_1": [
+        "audio/sfx/step_stone_1.ogg",
+        "audio/sfx/step_stone_1.mp3"
+      ],
+      "sfx_step_wood_0": [
+        "audio/sfx/step_wood_0.ogg",
+        "audio/sfx/step_wood_0.mp3"
+      ],
+      "sfx_step_wood_1": [
+        "audio/sfx/step_wood_1.ogg",
+        "audio/sfx/step_wood_1.mp3"
+      ],
+      "sfx_success": [
+        "audio/sfx/success.ogg",
+        "audio/sfx/success.mp3"
+      ],
+      "sfx_surprise": [
+        "audio/sfx/surprise.ogg",
+        "audio/sfx/surprise.mp3"
+      ],
+      "sfx_teleport": [
+        "audio/sfx/teleport.ogg",
+        "audio/sfx/teleport.mp3"
+      ],
+      "sfx_toast_pop": [
+        "audio/sfx/toast_pop.ogg",
+        "audio/sfx/toast_pop.mp3"
+      ],
+      "sfx_tommy_yip": [
+        "audio/sfx/tommy_yip.ogg",
+        "audio/sfx/tommy_yip.mp3"
+      ],
+      "sfx_turn_signal": [
+        "audio/sfx/turn_signal.ogg",
+        "audio/sfx/turn_signal.mp3"
+      ],
+      "sfx_ui_back": [
+        "audio/sfx/ui_back.ogg",
+        "audio/sfx/ui_back.mp3"
+      ],
+      "sfx_ui_close": [
+        "audio/sfx/ui_close.ogg",
+        "audio/sfx/ui_close.mp3"
+      ],
+      "sfx_ui_move": [
+        "audio/sfx/ui_move.ogg",
+        "audio/sfx/ui_move.mp3"
+      ],
+      "sfx_ui_open": [
+        "audio/sfx/ui_open.ogg",
+        "audio/sfx/ui_open.mp3"
+      ],
+      "sfx_whoosh": [
+        "audio/sfx/whoosh.ogg",
+        "audio/sfx/whoosh.mp3"
+      ],
+      "sfx_woodpecker": [
+        "audio/sfx/woodpecker.ogg",
+        "audio/sfx/woodpecker.mp3"
+      ],
+      "sfx_yawn": [
+        "audio/sfx/yawn.ogg",
+        "audio/sfx/yawn.mp3"
+      ],
+      "sfx_yay": [
+        "audio/sfx/yay.ogg",
+        "audio/sfx/yay.mp3"
+      ]
+    },
+    "ambience": {
+      "amb_car": [
+        "audio/ambience/amb_car.ogg",
+        "audio/ambience/amb_car.mp3"
+      ],
+      "amb_city": [
+        "audio/ambience/amb_city.ogg",
+        "audio/ambience/amb_city.mp3"
+      ],
+      "amb_dream": [
+        "audio/ambience/amb_dream.ogg",
+        "audio/ambience/amb_dream.mp3"
+      ],
+      "amb_farm": [
+        "audio/ambience/amb_farm.ogg",
+        "audio/ambience/amb_farm.mp3"
+      ],
+      "amb_forest": [
+        "audio/ambience/amb_forest.ogg",
+        "audio/ambience/amb_forest.mp3"
+      ],
+      "amb_home": [
+        "audio/ambience/amb_home.ogg",
+        "audio/ambience/amb_home.mp3"
+      ],
+      "amb_party": [
+        "audio/ambience/amb_party.ogg",
+        "audio/ambience/amb_party.mp3"
+      ],
+      "amb_suburb": [
+        "audio/ambience/amb_suburb.ogg",
+        "audio/ambience/amb_suburb.mp3"
+      ]
+    }
+  }
+}

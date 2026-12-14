@@ -1,0 +1,685 @@
+{
+  "frames": {
+    "house_red": {
+      "frame": {
+        "x": 1,
+        "y": 1,
+        "w": 80,
+        "h": 74
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 74
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 74
+      }
+    },
+    "house_blue": {
+      "frame": {
+        "x": 82,
+        "y": 1,
+        "w": 80,
+        "h": 74
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 74
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 74
+      }
+    },
+    "house_peach": {
+      "frame": {
+        "x": 163,
+        "y": 1,
+        "w": 80,
+        "h": 74
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 74
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 74
+      }
+    },
+    "tree_round": {
+      "frame": {
+        "x": 244,
+        "y": 1,
+        "w": 32,
+        "h": 43
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 43
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 43
+      }
+    },
+    "tree_round_light": {
+      "frame": {
+        "x": 277,
+        "y": 1,
+        "w": 32,
+        "h": 43
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 43
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 43
+      }
+    },
+    "bush_small": {
+      "frame": {
+        "x": 1,
+        "y": 76,
+        "w": 16,
+        "h": 14
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 14
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 14
+      }
+    },
+    "bush_flowers": {
+      "frame": {
+        "x": 458,
+        "y": 1,
+        "w": 20,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 20,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 20,
+        "h": 16
+      }
+    },
+    "fence_h": {
+      "frame": {
+        "x": 18,
+        "y": 76,
+        "w": 16,
+        "h": 14
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 14
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 14
+      }
+    },
+    "fence_v": {
+      "frame": {
+        "x": 411,
+        "y": 1,
+        "w": 6,
+        "h": 18
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 6,
+        "h": 18
+      },
+      "sourceSize": {
+        "w": 6,
+        "h": 18
+      }
+    },
+    "fence_post": {
+      "frame": {
+        "x": 492,
+        "y": 1,
+        "w": 6,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 6,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 6,
+        "h": 16
+      }
+    },
+    "lamppost": {
+      "frame": {
+        "x": 310,
+        "y": 1,
+        "w": 12,
+        "h": 41
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 41
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 41
+      }
+    },
+    "mailbox": {
+      "frame": {
+        "x": 385,
+        "y": 1,
+        "w": 12,
+        "h": 19
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 19
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 19
+      }
+    },
+    "bench": {
+      "frame": {
+        "x": 354,
+        "y": 1,
+        "w": 30,
+        "h": 19
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 19
+      },
+      "sourceSize": {
+        "w": 30,
+        "h": 19
+      }
+    },
+    "trash_bin": {
+      "frame": {
+        "x": 418,
+        "y": 1,
+        "w": 12,
+        "h": 17
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 17
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 17
+      }
+    },
+    "hydrant": {
+      "frame": {
+        "x": 479,
+        "y": 1,
+        "w": 12,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 16
+      }
+    },
+    "doghouse": {
+      "frame": {
+        "x": 323,
+        "y": 1,
+        "w": 30,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 30,
+        "h": 28
+      }
+    },
+    "dog_bowl": {
+      "frame": {
+        "x": 134,
+        "y": 76,
+        "w": 12,
+        "h": 7
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 7
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 7
+      }
+    },
+    "ball": {
+      "frame": {
+        "x": 147,
+        "y": 76,
+        "w": 7,
+        "h": 7
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 7,
+        "h": 7
+      },
+      "sourceSize": {
+        "w": 7,
+        "h": 7
+      }
+    },
+    "bone": {
+      "frame": {
+        "x": 155,
+        "y": 76,
+        "w": 12,
+        "h": 6
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 6
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 6
+      }
+    },
+    "poop": {
+      "frame": {
+        "x": 123,
+        "y": 76,
+        "w": 10,
+        "h": 9
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 10,
+        "h": 9
+      },
+      "sourceSize": {
+        "w": 10,
+        "h": 9
+      }
+    },
+    "poop_bag": {
+      "frame": {
+        "x": 61,
+        "y": 76,
+        "w": 10,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 10,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 10,
+        "h": 12
+      }
+    },
+    "puddle": {
+      "frame": {
+        "x": 102,
+        "y": 76,
+        "w": 20,
+        "h": 9
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 20,
+        "h": 9
+      },
+      "sourceSize": {
+        "w": 20,
+        "h": 9
+      }
+    },
+    "flowers_pink": {
+      "frame": {
+        "x": 72,
+        "y": 76,
+        "w": 14,
+        "h": 11
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 11
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 11
+      }
+    },
+    "flowers_yellow": {
+      "frame": {
+        "x": 87,
+        "y": 76,
+        "w": 14,
+        "h": 11
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 11
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 11
+      }
+    },
+    "flower_pot_pink": {
+      "frame": {
+        "x": 35,
+        "y": 76,
+        "w": 12,
+        "h": 14
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 14
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 14
+      }
+    },
+    "flower_pot_yellow": {
+      "frame": {
+        "x": 48,
+        "y": 76,
+        "w": 12,
+        "h": 14
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 14
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 14
+      }
+    },
+    "bicycle": {
+      "frame": {
+        "x": 431,
+        "y": 1,
+        "w": 26,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 26,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 26,
+        "h": 16
+      }
+    },
+    "garden_gnome": {
+      "frame": {
+        "x": 398,
+        "y": 1,
+        "w": 12,
+        "h": 18
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 18
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 18
+      }
+    }
+  },
+  "meta": {
+    "app": "tools/assets (generato)",
+    "version": "1.0",
+    "image": "suburb.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 499,
+      "h": 91
+    },
+    "scale": "1",
+    "bodies": {
+      "house_red": {
+        "x": 4,
+        "y": 44,
+        "w": 72,
+        "h": 30
+      },
+      "house_blue": {
+        "x": 4,
+        "y": 44,
+        "w": 72,
+        "h": 30
+      },
+      "house_peach": {
+        "x": 4,
+        "y": 44,
+        "w": 72,
+        "h": 30
+      },
+      "tree_round": {
+        "x": 11,
+        "y": 34,
+        "w": 10,
+        "h": 6
+      },
+      "tree_round_light": {
+        "x": 11,
+        "y": 34,
+        "w": 10,
+        "h": 6
+      },
+      "bush_small": {
+        "x": 2,
+        "y": 6,
+        "w": 12,
+        "h": 7
+      },
+      "bush_flowers": {
+        "x": 2,
+        "y": 7,
+        "w": 16,
+        "h": 8
+      },
+      "fence_h": {
+        "x": 0,
+        "y": 8,
+        "w": 16,
+        "h": 6
+      },
+      "fence_v": {
+        "x": 0,
+        "y": 0,
+        "w": 6,
+        "h": 18
+      },
+      "fence_post": {
+        "x": 0,
+        "y": 8,
+        "w": 6,
+        "h": 8
+      },
+      "lamppost": {
+        "x": 3,
+        "y": 35,
+        "w": 6,
+        "h": 5
+      },
+      "mailbox": {
+        "x": 3,
+        "y": 13,
+        "w": 6,
+        "h": 5
+      },
+      "bench": {
+        "x": 1,
+        "y": 9,
+        "w": 28,
+        "h": 9
+      },
+      "trash_bin": {
+        "x": 1,
+        "y": 8,
+        "w": 10,
+        "h": 8
+      },
+      "hydrant": {
+        "x": 2,
+        "y": 8,
+        "w": 8,
+        "h": 7
+      },
+      "doghouse": {
+        "x": 2,
+        "y": 12,
+        "w": 26,
+        "h": 16
+      },
+      "bicycle": {
+        "x": 2,
+        "y": 8,
+        "w": 22,
+        "h": 6
+      },
+      "garden_gnome": {
+        "x": 2,
+        "y": 12,
+        "w": 8,
+        "h": 6
+      }
+    }
+  }
+}

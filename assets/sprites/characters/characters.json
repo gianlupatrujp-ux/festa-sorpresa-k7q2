@@ -1,0 +1,31 @@
+{
+  "frameWidth": 32,
+  "frameHeight": 32,
+  "directions": [
+    "down",
+    "left",
+    "right",
+    "up"
+  ],
+  "layout": "righe 0-3 = giù/sinistra/destra/su; colonna 0 = fermo, 1-4 = camminata; riga 4 = extra",
+  "extraRow": {
+    "people": "colonne 0-3 = respiro (giù/sinistra/destra/su)",
+    "tommy": "colonne 0-1 = seduto, 2 = scodinzola, 3 = lingua fuori, 4 = salto (verso destra)"
+  },
+  "characters": {
+    "michela": "sprites/characters/michela.png",
+    "gianluca": "sprites/characters/gianluca.png",
+    "edoardo": "sprites/characters/edoardo.png",
+    "andrea": "sprites/characters/andrea.png",
+    "giuno": "sprites/characters/giuno.png",
+    "micol": "sprites/characters/micol.png",
+    "elisa": "sprites/characters/elisa.png",
+    "pietro": "sprites/characters/pietro.png",
+    "angie": "sprites/characters/angie.png",
+    "sandro": "sprites/characters/sandro.png",
+    "carmen": "sprites/characters/carmen.png",
+    "francesca": "sprites/characters/francesca.png",
+    "alice": "sprites/characters/alice.png",
+    "tommy": "sprites/characters/tommy.png"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "frameWidth": 96,
+  "frameHeight": 96,
+  "expressions": [
+    "neutral",
+    "happy",
+    "laugh",
+    "surprised",
+    "sad",
+    "angry",
+    "blush",
+    "blink"
+  ],
+  "characters": {
+    "michela": "portraits/michela.png",
+    "gianluca": "portraits/gianluca.png",
+    "edoardo": "portraits/edoardo.png",
+    "andrea": "portraits/andrea.png",
+    "giuno": "portraits/giuno.png",
+    "micol": "portraits/micol.png",
+    "elisa": "portraits/elisa.png",
+    "pietro": "portraits/pietro.png",
+    "angie": "portraits/angie.png",
+    "sandro": "portraits/sandro.png",
+    "carmen": "portraits/carmen.png",
+    "francesca": "portraits/francesca.png",
+    "alice": "portraits/alice.png",
+    "tommy": "portraits/tommy.png"
+  }
+}
